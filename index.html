@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Tokyo Quest Map</title>
+<meta name="description" content="Carte de Tokyo façon jeu vidéo : toilettes, ATM, konbini, métro et retour à l'hôtel.">
+<meta name="theme-color" content="#1a1e63">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Tokyo Quest">
+<meta name="robots" content="noindex">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icons/icon-180.png">
+<link rel="icon" href="icons/icon-192.png">
+<link rel="stylesheet" href="vendor/maplibre-gl.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="map" aria-label="Carte de Tokyo"></div>
+
+<header id="top">
+  <button id="tracker" class="win"><span id="arrow" aria-hidden="true"></span><span class="txt"><b id="t-name"></b><span id="t-dist"></span></span></button>
+  <p id="offline" class="win" hidden>Hors ligne</p>
+</header>
+
+<div id="side">
+  <button id="theme" class="win round" aria-label="Passer en mode jour ou nuit"></button>
+  <button id="locate" class="win round" aria-label="Me localiser"></button>
+</div>
+
+<div id="bottom">
+  <p id="toast" class="win" role="status" hidden></p>
+  <section id="panel" class="win" hidden aria-live="polite"></section>
+  <nav id="menu" class="win" aria-label="Commandes"></nav>
+</div>
+
+<div id="intro" hidden>
+  <div class="win">
+    <h1>Tokyo Quest Map</h1>
+    <p>Toilettes, ATM, konbini et métro les plus proches, même sans réseau.</p>
+    <p id="install">Pour l'installer : touche <b>Partager</b> dans Safari, puis <b>Sur l'écran d'accueil</b>.</p>
+    <button id="start" class="act">Activer ma position</button>
+    <button id="skip" class="act quiet">Explorer sans position</button>
+  </div>
+</div>
+
+<script src="vendor/maplibre-gl.js"></script>
+<script src="sprites.js"></script>
+<script src="mapstyle.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
